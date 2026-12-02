@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Daniel%20Erkinov&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Sales%20Automation%20%E2%80%A2%20CRM%20%E2%80%A2%20Telegram%20Bots%20%26%20Mini%20Apps&descAlignY=58&descSize=16" width="100%"/>
+<h1>Daniel Erkinov 👋</h1>
+<p><b>Sales Automation • CRM • Telegram Bots &amp; Mini Apps</b></p>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=600&lines=%D0%90%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%B7%D0%B8%D1%80%D1%83%D1%8E+%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B8+%D0%B8%D0%B7%D0%BD%D1%83%D1%82%D1%80%D0%B8+%F0%9F%93%88;Telegram-%D0%B1%D0%BE%D1%82%D1%8B+%D0%B8+Mini+Apps+%F0%9F%A4%96;CRM%3A+Bitrix24+%E2%80%A2+NCRM+%E2%80%A2+keyCRM+%E2%9A%99%EF%B8%8F;%D0%A2%D0%B0%D1%88%D0%BA%D0%B5%D0%BD%D1%82%2C+%D0%A3%D0%B7%D0%B1%D0%B5%D0%BA%D0%B8%D1%81%D1%82%D0%B0%D0%BD+%F0%9F%87%BA%F0%9F%87%BF" alt="Typing SVG" /></a>
 
@@ -87,7 +88,5 @@ open_to:   [full-time, part-time, fixed-price projects]
 
 ### 🤝 Нужен бот, Mini App или CRM под вашу задачу?
 **Фиксированная цена и срок.** Пишите в Telegram 👉 [@dony800](https://t.me/dony800)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%"/>
 
 </div>
